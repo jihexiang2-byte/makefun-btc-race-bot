@@ -1,0 +1,2 @@
+Muse GitHub write test
+Created 2026-12-06 to verify read/write access.
